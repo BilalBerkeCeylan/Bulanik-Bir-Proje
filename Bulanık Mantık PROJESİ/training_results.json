@@ -1,0 +1,33 @@
+{
+  "dataset": "ETS-Data: Electric Vehicle Trip Energy Consumption Data",
+  "source": "https://doi.org/10.26599/ETSD.2023.9190020",
+  "target": "100 * trip energy consumption (kWh) / trip distance (km)",
+  "feature": "trip mean speed derived from trip distance / trip duration",
+  "rawRows": 10151,
+  "retainedRows": 9727,
+  "vehicles": 50,
+  "trainVehicles": 40,
+  "testVehicles": 10,
+  "trainTrips": 8101,
+  "testTrips": 1626,
+  "trainingMeanConsumption": 21.95689836860639,
+  "filters": "distance >= 1 km; duration 2..300 min; derived speed 3..120 km/h; consumption 2..60 kWh/100 km",
+  "metrics": {
+    "constant": {
+      "mae": 4.553069188921655,
+      "rmse": 5.948932377909464,
+      "r2": -0.023456938258078264
+    },
+    "linear": {
+      "mae": 4.558483583302912,
+      "rmse": 5.953458333256397,
+      "r2": -0.02501482534411381
+    },
+    "randomForest": {
+      "mae": 4.589801811275775,
+      "rmse": 5.984127464874505,
+      "r2": -0.03560271716238539
+    }
+  },
+  "selectedModel": "constant"
+}
